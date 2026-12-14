@@ -71,17 +71,16 @@ export default function AdminDashboardPage() {
           </div>
         </div>
         <div className="flex items-center gap-3 border-l border-outline-variant/30">
-            <div className="text-right hidden xl:block">
-              <p className="text-[12px] leading-[16px] tracking-[0.05em] font-bold text-on-surface leading-none">
-                Admin Cusco
-              </p>
-              <p className="text-[14px] leading-[20px] text-on-surface-variant">
-                Gestión Municipal
-              </p>
-            </div>
-            <div className="w-10 h-10 rounded-full border-2 border-primary-fixed bg-primary-container flex items-center justify-center text-on-primary-container font-bold">
-              <span className="material-symbols-outlined">person</span>
-            </div>
+          <div className="text-right hidden xl:block">
+            <p className="text-[12px] leading-[16px] tracking-[0.05em] font-bold text-on-surface leading-none">
+              Admin Cusco
+            </p>
+            <p className="text-[14px] leading-[20px] text-on-surface-variant">
+              Gestión Municipal
+            </p>
+          </div>
+          <div className="w-10 h-10 rounded-full border-2 border-primary-fixed bg-primary-container flex items-center justify-center text-on-primary-container font-bold">
+            <span className="material-symbols-outlined">person</span>
           </div>
         </div>
       </header>
